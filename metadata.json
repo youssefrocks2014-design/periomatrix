@@ -1,0 +1,6 @@
+{
+  "name": "PerioMatrix",
+  "description": "Periodontology & Implantology Master's thesis workspace for PubMed/OpenAlex PICO literature triage, PRISMA screening, native PDF evidence extraction, and clinical synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
